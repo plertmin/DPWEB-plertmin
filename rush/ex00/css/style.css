@@ -1,0 +1,23 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.hero-section {
+    min-height: 100vh;
+    background: linear-gradient(rgba(13, 110, 253, 0.8), rgba(10, 88, 202, 0.85)),
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+}
+
+section {
+    padding: 90px 0;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border: 5px solid #0d6efd;
+}
